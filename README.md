@@ -107,7 +107,7 @@ GCN과 DMoN을 연결한 end-to-end 프레임워크를 설계했습니다.
 
 관련 연구:
 
-[Graph Neural Network-Based Topic Model](https://github.com/Soonwoo3380/gnn-topic-model)
+[Graph Neural Network-Based Topic Model](https://github.com/Soonwoo3380/gnn-based-topic-modeling)
 
 ---
 
